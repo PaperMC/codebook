@@ -167,11 +167,11 @@ public final class Main implements Callable<Integer> {
 
         @CommandLine.Option(
                 names = {"-c", "--input-classpath"},
-                split = ":(?!\\\\)",
-                splitSynopsisLabel = ":",
+                split = "${sys:path.separator}",
+                splitSynopsisLabel = "${sys:path.separator}",
                 paramLabel = "<jar>",
                 description =
-                        "Additional classpath jars, provided in standard classpath format (use : to separate jars on the path).")
+                        "Additional classpath jars, provided in standard classpath format (use ${sys:path.separator} to separate jars on the path).")
         private @Nullable List<Path> inputClasspath;
     }
 

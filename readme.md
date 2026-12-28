@@ -90,7 +90,7 @@ There are 2 methods of providing inputs, and they are mutually exclusive:
                             The Minecraft version (matched from the manifest) to download and remap.
   -i, --input=<input-jar>   The input jar to remap.
   -c, --input-classpath=<jar>[:<jar>...]
-                            Additional classpath jars, provided in standard classpath format (use : to separate jars on the path).
+                            Additional classpath jars, provided in standard classpath format (use : to separate jars on the path, or ; on Windows).
 ```
 
 Building
